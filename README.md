@@ -1,5 +1,3 @@
-# google-cybersecurity-portfolio
-Portfolio for the Google Cybersecurity Professional Certificate - Coursera
 # Google Cybersecurity Professional Certificate
 
 **Portfolio** | [Coursera Profile](your-link) | [LinkedIn](your-link)
