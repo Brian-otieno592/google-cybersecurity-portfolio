@@ -1,7 +1,9 @@
-# Google Cybersecurity Professional Certificate — Portfolio
+# Google Cybersecurity Professional Certificate — Portfolio # 
+-----------------------------------------------------------------------------------
+**Author:** Brian Otieno
 
-**Author:** Brian Otieno  
-**Program:** Google Cybersecurity Professional Certificate (Coursera)  
+**Program:** Google Cybersecurity Professional Certificate (Coursera)   
+
 **Purpose:** Practical portfolio deliverables demonstrating job-ready skills
 
 > This portfolio contains the hands-on work products from the certificate program.
@@ -57,7 +59,7 @@ google-cybersecurity-portfolio/
 | Repository | Purpose |
 |------------|---------|
 | [google-cybersecurity-certificate](https://github.com/Brian-otieno592/google-cybersecurity-certificate) | Full course notes, scripts, resources |
-| [confidential-computing](https://github.com/Brian-otieno592/confidential-computing) | Practical projects and lab work |
+| [secure-computing](https://github.com/Brian-otieno592/secure-computing) | Practical projects and lab work |
 | [SIEM-Simulations-Log-Analysis](https://github.com/Brian-otieno592/SIEM-Simulations-Log-Analysis) | Suricata / SIEM detection lab |
 
 ---
