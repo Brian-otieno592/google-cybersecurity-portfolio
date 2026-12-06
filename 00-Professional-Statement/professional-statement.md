@@ -46,8 +46,7 @@ In this role I would:
 - Escalate confirmed threats with supporting evidence to senior analysts
 - Contribute to detection rule tuning to reduce false positive noise
 
-**Three-year goal:** Progress to Tier 2 SOC or penetration testing, backed by
-CompTIA Security+ and hands-on lab experience.
+**Three-year goal:** Progressing in secure systems engineering. I'm currently a computer science student with a strong grasp of secure computing fundamentals, aiming to build well-understood systems backed by an indispensable layer of security.
 
 ---
 
