@@ -6,7 +6,7 @@ Brian Otieno
 
 ## Who I Am
 
-I am an emerging cybersecurity professional completing the Google Cybersecurity
+I am an emerging cybersecurity professional who has completed the Google Cybersecurity
 Professional Certificate with a background in python coding & hands-on technical building.
 My approach to security is shaped by first-principles thinking — I want to understand
 *why* systems fail, not just apply checklists.
